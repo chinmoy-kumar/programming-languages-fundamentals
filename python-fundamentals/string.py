@@ -1,7 +1,7 @@
 """ 
 NOTE:
 Mutable means chageable
-immutable means not changeable 
+immutable means not changeable  
 """
 name = "Mr. Robert"
 message = 'Robert\'s letter' # escape character: https://www.w3schools.com/python/gloss_python_escape_characters.asp

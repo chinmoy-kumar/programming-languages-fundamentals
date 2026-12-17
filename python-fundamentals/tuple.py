@@ -11,7 +11,6 @@ print(type(things))
 print(things[0])
 print(things[-2])
 print(things[3:6]) # tuple slicing
-
 if 'phone' in things:
     print('exists')
 
